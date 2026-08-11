@@ -1,3 +1,6 @@
+
+</think>
+
 # kanboard-redmine
 Import Redmine issues in [Kanboard](https://github.com/kanboard/kanboard)
 
@@ -30,7 +33,7 @@ Configuration
 
 Configure Redmine URL in Config Integrations (?controller=ConfigController&action=integrations)
 
-Then, each member has to add his own API key in his profile
+Then, each member has to add their own API token in their profile
 
 Usage
 -----
